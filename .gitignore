@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+.venv
+
+# Environment variables - CONTAINS SECRETS
+.env
+
+# Database files
+*.db
+*.sqlite3
+healthmonitor.db
+
+# IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+terraform/terraform.tfvars
+
+# SSH Keys
+*.pem
+*.ppk
+
+# Compressed files
+*.tar.gz
+*.zip
+
+# Deployment scripts with credentials
+deploy.sh
+deploy_app.ps1
+deploy_script.sh
+test_deployment.ps1
+
+# Test and summary files
+test_api.py
+test_comprehensive.py
+TESTING_SUMMARY.md
+AWS_DEPLOYMENT_SUMMARY.md

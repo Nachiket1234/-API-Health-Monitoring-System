@@ -1,0 +1,5 @@
+aws_region     = "us-east-1"
+project_name   = "api-health-monitor"
+db_password    = "YourSecurePassword123!"
+ses_from_email = "noreply@yourdomain.com"
+ssh_key_name   = "your-key-pair-name"
